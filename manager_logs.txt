@@ -1,0 +1,301 @@
+﻿[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 0-wazuh-init: executing... 
+/var/ossec/data_tmp/permanent/var/ossec/api/configuration/
+The path /var/ossec/api/configuration is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/etc/
+The path /var/ossec/etc is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/logs/
+The path /var/ossec/logs is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/queue/
+The path /var/ossec/queue is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/agentless/
+The path /var/ossec/agentless is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/var/multigroups/
+Installing /var/ossec/var/multigroups
+/var/ossec/data_tmp/permanent/var/ossec/integrations/
+The path /var/ossec/integrations is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/active-response/bin/
+The path /var/ossec/active-response/bin is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/wodles/
+The path /var/ossec/wodles is already mounted
+/var/ossec/data_tmp/permanent/etc/filebeat/
+The path /etc/filebeat is already mounted
+Updating /var/ossec/etc/internal_options.conf
+Updating /var/ossec/integrations/slack
+Updating /var/ossec/integrations/slack.py
+Updating /var/ossec/integrations/virustotal
+Updating /var/ossec/integrations/virustotal.py
+Updating /var/ossec/integrations/shuffle
+Updating /var/ossec/integrations/shuffle.py
+Updating /var/ossec/integrations/pagerduty
+Updating /var/ossec/integrations/pagerduty.py
+Updating /var/ossec/integrations/maltiverse
+Updating /var/ossec/integrations/maltiverse.py
+Updating /var/ossec/active-response/bin/default-firewall-drop
+Updating /var/ossec/active-response/bin/disable-account
+Updating /var/ossec/active-response/bin/firewalld-drop
+Updating /var/ossec/active-response/bin/firewall-drop
+Updating /var/ossec/active-response/bin/host-deny
+Updating /var/ossec/active-response/bin/ip-customblock
+Updating /var/ossec/active-response/bin/ipfw
+Updating /var/ossec/active-response/bin/kaspersky.py
+Updating /var/ossec/active-response/bin/kaspersky
+Updating /var/ossec/active-response/bin/npf
+Updating /var/ossec/active-response/bin/wazuh-slack
+Updating /var/ossec/active-response/bin/pf
+Updating /var/ossec/active-response/bin/restart-wazuh
+Updating /var/ossec/active-response/bin/restart.sh
+Updating /var/ossec/active-response/bin/route-null
+Updating /var/ossec/agentless/sshlogin.exp
+Updating /var/ossec/agentless/ssh_pixconfig_diff
+Updating /var/ossec/agentless/ssh_asa-fwsmconfig_diff
+Updating /var/ossec/agentless/ssh_integrity_check_bsd
+Updating /var/ossec/agentless/main.exp
+Updating /var/ossec/agentless/su.exp
+Updating /var/ossec/agentless/ssh_integrity_check_linux
+Updating /var/ossec/agentless/register_host.sh
+Updating /var/ossec/agentless/ssh_generic_diff
+Updating /var/ossec/agentless/ssh_foundry_diff
+Updating /var/ossec/agentless/ssh_nopass.exp
+Updating /var/ossec/agentless/ssh.exp
+Updating /var/ossec/wodles/utils.py
+Updating /var/ossec/wodles/aws/aws-s3
+Updating /var/ossec/wodles/aws/aws-s3.py
+Updating /var/ossec/wodles/aws/__init__.py
+Updating /var/ossec/wodles/aws/aws_tools.py
+Updating /var/ossec/wodles/aws/wazuh_integration.py
+Updating /var/ossec/wodles/aws/buckets_s3/__init__.py
+Updating /var/ossec/wodles/aws/buckets_s3/aws_bucket.py
+Updating /var/ossec/wodles/aws/buckets_s3/cloudtrail.py
+Updating /var/ossec/wodles/aws/buckets_s3/config.py
+Updating /var/ossec/wodles/aws/buckets_s3/guardduty.py
+Updating /var/ossec/wodles/aws/buckets_s3/load_balancers.py
+Updating /var/ossec/wodles/aws/buckets_s3/server_access.py
+Updating /var/ossec/wodles/aws/buckets_s3/umbrella.py
+Updating /var/ossec/wodles/aws/buckets_s3/vpcflow.py
+Updating /var/ossec/wodles/aws/buckets_s3/waf.py
+Updating /var/ossec/wodles/aws/services/__init__.py
+Updating /var/ossec/wodles/aws/services/aws_service.py
+Updating /var/ossec/wodles/aws/services/cloudwatchlogs.py
+Updating /var/ossec/wodles/aws/services/inspector.py
+Updating /var/ossec/wodles/aws/subscribers/__init__.py
+Updating /var/ossec/wodles/aws/subscribers/s3_log_handler.py
+Updating /var/ossec/wodles/aws/subscribers/sqs_message_processor.py
+Updating /var/ossec/wodles/aws/subscribers/sqs_queue.py
+Updating /var/ossec/wodles/azure/azure-logs
+Updating /var/ossec/wodles/azure/azure-logs.py
+Updating /var/ossec/wodles/azure/db/orm.py
+Updating /var/ossec/wodles/azure/db/utils.py
+Updating /var/ossec/wodles/azure/db/__init__.py
+Updating /var/ossec/wodles/azure/azure_utils.py
+Updating /var/ossec/wodles/azure/azure_services/__init__.py
+Updating /var/ossec/wodles/azure/azure_services/analytics.py
+Updating /var/ossec/wodles/azure/azure_services/graph.py
+Updating /var/ossec/wodles/azure/azure_services/storage.py
+Updating /var/ossec/wodles/docker/DockerListener
+Updating /var/ossec/wodles/docker/DockerListener.py
+Updating /var/ossec/wodles/gcloud/gcloud
+Updating /var/ossec/wodles/gcloud/gcloud.py
+Updating /var/ossec/wodles/gcloud/integration.py
+Updating /var/ossec/wodles/gcloud/tools.py
+Updating /var/ossec/wodles/gcloud/exceptions.py
+Updating /var/ossec/wodles/gcloud/buckets/bucket.py
+Updating /var/ossec/wodles/gcloud/buckets/access_logs.py
+Updating /var/ossec/wodles/gcloud/pubsub/subscriber.py
+Updating /var/ossec/etc/lists/malicious-ioc/malicious-ip
+Updating /var/ossec/etc/lists/malicious-ioc/malicious-domains
+Updating /var/ossec/etc/lists/malicious-ioc/malware-hashes
+Updating /etc/filebeat/wazuh-template.json
+Updating /etc/filebeat/filebeat.yml
+Removing /var/ossec/queue/db/.template.db
+Identified Wazuh configuration files to mount...
+'/wazuh-config-mount/etc/ossec.conf' -> '/var/ossec/etc/ossec.conf'
+[cont-init.d] 0-wazuh-init: exited 0.
+[cont-init.d] 1-config-filebeat: executing... 
+[cont-init.d] 1-config-filebeat: exited 0.
+[cont-init.d] 2-manager: executing... 
+Starting Wazuh v4.14.2...
+Started wazuh-apid...
+Started wazuh-csyslogd...
+Started wazuh-dbd...
+Started wazuh-integratord...
+Started wazuh-agentlessd...
+Started wazuh-authd...
+Started wazuh-db...
+Started wazuh-execd...
+Started wazuh-analysisd...
+Started wazuh-syscheckd...
+Started wazuh-remoted...
+Started wazuh-logcollector...
+Started wazuh-monitord...
+Started wazuh-modulesd...
+Completed.
+[cont-init.d] 2-manager: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+2026/03/02 15:04:35 sca: INFO: Starting evaluation of policy: '/var/ossec/ruleset/sca/cis_amazon_linux_2023.yml'
+2026/03/02 15:04:36 wazuh-modulesd:syscollector: INFO: Module started.
+2026/03/02 15:04:36 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/03/02 15:04:37 wazuh-syscheckd: INFO: (6009): File integrity monitoring scan ended.
+2026/03/02 15:04:37 wazuh-syscheckd: INFO: FIM sync module started.
+2026/03/02 15:04:38 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-packages-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:38 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-vulnerabilities-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:38 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-system-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-processes-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+[services.d] done.
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-ports-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-hotfixes-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 wazuh-modulesd:vulnerability-scanner: ERROR: Error opening the database: Vendor map can not be found in DB..
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-hardware-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:40 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-protocols-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:40 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-interfaces-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:40 wazuh-modulesd:vulnerability-scanner: INFO: Vulnerability scanner module started.
+2026/03/02 15:04:41 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-networks-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:42 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-users-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:42 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-groups-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:43 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-browser-extensions-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:43 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-services-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:43 logger-helper: INFO: InventoryHarvesterFacade module started.
+2026/03/02 15:05:15 sca: INFO: Evaluation finished for policy '/var/ossec/ruleset/sca/cis_amazon_linux_2023.yml'
+2026/03/02 15:05:15 sca: INFO: Security Configuration Assessment scan finished. Duration: 40 seconds.
+2026/03/02 15:05:19 wazuh-syscheckd: INFO: netstat not available. Skipping port check.
+2026/03/02 15:05:24 rootcheck: INFO: Ending rootcheck scan.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-packages-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-system-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-processes-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-vulnerabilities-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hardware-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-ports-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hotfixes-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-protocols-wazuh.manager.
+2026/03/02 15:05:43 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-interfaces-wazuh.manager.
+2026/03/02 15:05:43 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-networks-wazuh.manager.
+2026/03/02 15:05:44 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-users-wazuh.manager.
+2026/03/02 15:05:44 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-groups-wazuh.manager.
+2026/03/02 15:05:45 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-browser-extensions-wazuh.manager.
+2026/03/02 15:05:46 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-services-wazuh.manager.
+2026/03/02 15:05:56 wazuh-modulesd:vulnerability-scanner: INFO: Initiating update feed process.
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 0-wazuh-init: executing... 
+/var/ossec/data_tmp/permanent/var/ossec/api/configuration/
+The path /var/ossec/api/configuration is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/etc/
+The path /var/ossec/etc is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/logs/
+The path /var/ossec/logs is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/queue/
+The path /var/ossec/queue is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/agentless/
+The path /var/ossec/agentless is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/var/multigroups/
+Installing /var/ossec/var/multigroups
+Error executing command: 'cp -ar /var/ossec/data_tmp/permanent/var/ossec/var/multigroups/. /var/ossec/var/multigroups'.
+Exiting.
+[cont-init.d] 0-wazuh-init: exited 1.
+[cont-init.d] 1-config-filebeat: executing... 
+[cont-init.d] 1-config-filebeat: exited 0.
+[cont-init.d] 2-manager: executing... 
+Starting Wazuh v4.14.2...
+wazuh-apid: Process 571 not used by Wazuh, removing...
+wazuh-apid: Non existent process 579, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 573, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 576, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 572, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 579, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 573, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 576, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 572, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 579, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 573, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 576, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 572, removing from /var/ossec/var/run...
+Started wazuh-apid...
+Started wazuh-csyslogd...
+Started wazuh-dbd...
+Started wazuh-integratord...
+Started wazuh-agentlessd...
+wazuh-authd: Process 621 not used by Wazuh, removing...
+Started wazuh-authd...
+wazuh-db: Process 639 not used by Wazuh, removing...
+Started wazuh-db...
+wazuh-execd: Process 674 not used by Wazuh, removing...
+Started wazuh-execd...
+wazuh-analysisd: Process 688 not used by Wazuh, removing...
+Started wazuh-analysisd...
+wazuh-syscheckd: Process 701 not used by Wazuh, removing...
+Started wazuh-syscheckd...
+wazuh-remoted: Process 716 not used by Wazuh, removing...
+Started wazuh-remoted...
+wazuh-logcollector: Process 757 not used by Wazuh, removing...
+Started wazuh-logcollector...
+wazuh-monitord: Process 822 not used by Wazuh, removing...
+Started wazuh-monitord...
+wazuh-modulesd: Process 844 not used by Wazuh, removing...
+Started wazuh-modulesd...
+Completed.
+[cont-init.d] 2-manager: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+2026/03/02 15:25:19 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-protocols-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-interfaces-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-networks-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-users-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 wazuh-modulesd:vulnerability-scanner: ERROR: Error opening the database: Vendor map can not be found in DB..
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-groups-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-browser-extensions-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 logger-helper: INFO: InventoryHarvesterFacade module started.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-services-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 wazuh-modulesd:vulnerability-scanner: INFO: Vulnerability scanner module started.
+[services.d] done.
+2026/03/02 15:25:51 sca: INFO: Evaluation finished for policy '/var/ossec/ruleset/sca/cis_amazon_linux_2023.yml'
+2026/03/02 15:25:51 sca: INFO: Security Configuration Assessment scan finished. Duration: 34 seconds.
+2026/03/02 15:25:57 wazuh-syscheckd: INFO: netstat not available. Skipping port check.
+2026/03/02 15:26:02 rootcheck: INFO: Ending rootcheck scan.
+2026/03/02 15:26:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-groups-wazuh.manager.
+2026/03/02 15:26:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-services-wazuh.manager.
+2026/03/02 15:26:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-browser-extensions-wazuh.manager.
+2026/03/02 15:27:08 wazuh-modulesd:vulnerability-scanner: INFO: Initiating update feed process.
+2026/03/02 15:27:21 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-packages-wazuh.manager.
+2026/03/02 15:27:22 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-vulnerabilities-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-processes-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-system-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-ports-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-networks-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hardware-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hotfixes-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-protocols-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-interfaces-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-users-wazuh.manager.
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 0-wazuh-init: executing... 
+/var/ossec/data_tmp/permanent/var/ossec/api/configuration/
+The path /var/ossec/api/configuration is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/etc/
+The path /var/ossec/etc is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/logs/
+The path /var/ossec/logs is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/queue/
+The path /var/ossec/queue is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/agentless/
+The path /var/ossec/agentless is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/var/multigroups/
+Installing /var/ossec/var/multigroups
+Error executing command: 'cp -ar /var/ossec/data_tmp/permanent/var/ossec/var/multigroups/. /var/ossec/var/multigroups'.
+Exiting.
+[cont-init.d] 0-wazuh-init: exited 1.
+[cont-init.d] 1-config-filebeat: executing... 
+[cont-init.d] 1-config-filebeat: exited 0.
+[cont-init.d] 2-manager: executing... 

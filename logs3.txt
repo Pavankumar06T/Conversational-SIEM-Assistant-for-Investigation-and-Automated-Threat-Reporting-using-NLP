@@ -1,0 +1,459 @@
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 0-wazuh-init: executing... 
+/var/ossec/data_tmp/permanent/var/ossec/api/configuration/
+The path /var/ossec/api/configuration is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/etc/
+The path /var/ossec/etc is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/logs/
+The path /var/ossec/logs is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/queue/
+The path /var/ossec/queue is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/agentless/
+The path /var/ossec/agentless is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/var/multigroups/
+Installing /var/ossec/var/multigroups
+/var/ossec/data_tmp/permanent/var/ossec/integrations/
+The path /var/ossec/integrations is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/active-response/bin/
+The path /var/ossec/active-response/bin is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/wodles/
+The path /var/ossec/wodles is already mounted
+/var/ossec/data_tmp/permanent/etc/filebeat/
+The path /etc/filebeat is already mounted
+Updating /var/ossec/etc/internal_options.conf
+Updating /var/ossec/integrations/slack
+Updating /var/ossec/integrations/slack.py
+Updating /var/ossec/integrations/virustotal
+Updating /var/ossec/integrations/virustotal.py
+Updating /var/ossec/integrations/shuffle
+Updating /var/ossec/integrations/shuffle.py
+Updating /var/ossec/integrations/pagerduty
+Updating /var/ossec/integrations/pagerduty.py
+Updating /var/ossec/integrations/maltiverse
+Updating /var/ossec/integrations/maltiverse.py
+Updating /var/ossec/active-response/bin/default-firewall-drop
+Updating /var/ossec/active-response/bin/disable-account
+Updating /var/ossec/active-response/bin/firewalld-drop
+Updating /var/ossec/active-response/bin/firewall-drop
+Updating /var/ossec/active-response/bin/host-deny
+Updating /var/ossec/active-response/bin/ip-customblock
+Updating /var/ossec/active-response/bin/ipfw
+Updating /var/ossec/active-response/bin/kaspersky.py
+Updating /var/ossec/active-response/bin/kaspersky
+Updating /var/ossec/active-response/bin/npf
+Updating /var/ossec/active-response/bin/wazuh-slack
+Updating /var/ossec/active-response/bin/pf
+Updating /var/ossec/active-response/bin/restart-wazuh
+Updating /var/ossec/active-response/bin/restart.sh
+Updating /var/ossec/active-response/bin/route-null
+Updating /var/ossec/agentless/sshlogin.exp
+Updating /var/ossec/agentless/ssh_pixconfig_diff
+Updating /var/ossec/agentless/ssh_asa-fwsmconfig_diff
+Updating /var/ossec/agentless/ssh_integrity_check_bsd
+Updating /var/ossec/agentless/main.exp
+Updating /var/ossec/agentless/su.exp
+Updating /var/ossec/agentless/ssh_integrity_check_linux
+Updating /var/ossec/agentless/register_host.sh
+Updating /var/ossec/agentless/ssh_generic_diff
+Updating /var/ossec/agentless/ssh_foundry_diff
+Updating /var/ossec/agentless/ssh_nopass.exp
+Updating /var/ossec/agentless/ssh.exp
+Updating /var/ossec/wodles/utils.py
+Updating /var/ossec/wodles/aws/aws-s3
+Updating /var/ossec/wodles/aws/aws-s3.py
+Updating /var/ossec/wodles/aws/__init__.py
+Updating /var/ossec/wodles/aws/aws_tools.py
+Updating /var/ossec/wodles/aws/wazuh_integration.py
+Updating /var/ossec/wodles/aws/buckets_s3/__init__.py
+Updating /var/ossec/wodles/aws/buckets_s3/aws_bucket.py
+Updating /var/ossec/wodles/aws/buckets_s3/cloudtrail.py
+Updating /var/ossec/wodles/aws/buckets_s3/config.py
+Updating /var/ossec/wodles/aws/buckets_s3/guardduty.py
+Updating /var/ossec/wodles/aws/buckets_s3/load_balancers.py
+Updating /var/ossec/wodles/aws/buckets_s3/server_access.py
+Updating /var/ossec/wodles/aws/buckets_s3/umbrella.py
+Updating /var/ossec/wodles/aws/buckets_s3/vpcflow.py
+Updating /var/ossec/wodles/aws/buckets_s3/waf.py
+Updating /var/ossec/wodles/aws/services/__init__.py
+Updating /var/ossec/wodles/aws/services/aws_service.py
+Updating /var/ossec/wodles/aws/services/cloudwatchlogs.py
+Updating /var/ossec/wodles/aws/services/inspector.py
+Updating /var/ossec/wodles/aws/subscribers/__init__.py
+Updating /var/ossec/wodles/aws/subscribers/s3_log_handler.py
+Updating /var/ossec/wodles/aws/subscribers/sqs_message_processor.py
+Updating /var/ossec/wodles/aws/subscribers/sqs_queue.py
+Updating /var/ossec/wodles/azure/azure-logs
+Updating /var/ossec/wodles/azure/azure-logs.py
+Updating /var/ossec/wodles/azure/db/orm.py
+Updating /var/ossec/wodles/azure/db/utils.py
+Updating /var/ossec/wodles/azure/db/__init__.py
+Updating /var/ossec/wodles/azure/azure_utils.py
+Updating /var/ossec/wodles/azure/azure_services/__init__.py
+Updating /var/ossec/wodles/azure/azure_services/analytics.py
+Updating /var/ossec/wodles/azure/azure_services/graph.py
+Updating /var/ossec/wodles/azure/azure_services/storage.py
+Updating /var/ossec/wodles/docker/DockerListener
+Updating /var/ossec/wodles/docker/DockerListener.py
+Updating /var/ossec/wodles/gcloud/gcloud
+Updating /var/ossec/wodles/gcloud/gcloud.py
+Updating /var/ossec/wodles/gcloud/integration.py
+Updating /var/ossec/wodles/gcloud/tools.py
+Updating /var/ossec/wodles/gcloud/exceptions.py
+Updating /var/ossec/wodles/gcloud/buckets/bucket.py
+Updating /var/ossec/wodles/gcloud/buckets/access_logs.py
+Updating /var/ossec/wodles/gcloud/pubsub/subscriber.py
+Updating /var/ossec/etc/lists/malicious-ioc/malicious-ip
+Updating /var/ossec/etc/lists/malicious-ioc/malicious-domains
+Updating /var/ossec/etc/lists/malicious-ioc/malware-hashes
+Updating /etc/filebeat/wazuh-template.json
+Updating /etc/filebeat/filebeat.yml
+find: '/proc/397/task/397/fd/5': No such file or directory
+find: '/proc/397/task/397/fdinfo/5': No such file or directory
+find: '/proc/397/fd/6': No such file or directory
+find: '/proc/397/fdinfo/6': No such file or directory
+find: '/proc/398/task/398/fd/5': No such file or directory
+find: '/proc/398/task/398/fdinfo/5': No such file or directory
+find: '/proc/398/fd/6': No such file or directory
+find: '/proc/398/fdinfo/6': No such file or directory
+find: '/proc/399/task/399/fd/5': No such file or directory
+find: '/proc/399/task/399/fdinfo/5': No such file or directory
+find: '/proc/399/fd/6': No such file or directory
+find: '/proc/399/fdinfo/6': No such file or directory
+Removing /var/ossec/queue/db/.template.db
+Identified Wazuh configuration files to mount...
+'/wazuh-config-mount/etc/ossec.conf' -> '/var/ossec/etc/ossec.conf'
+[cont-init.d] 0-wazuh-init: exited 0.
+[cont-init.d] 1-config-filebeat: executing... 
+Customize Elasticsearch output IP
+Configuring username.
+Configuring password.
+Configuring SSL verification mode.
+Configuring Certificate Authorities.
+Configuring SSL Certificate.
+Configuring SSL Key.
+[cont-init.d] 1-config-filebeat: exited 0.
+[cont-init.d] 2-manager: executing... 
+Configuring password.
+2026/03/02 15:04:22 wazuh-modulesd:router: INFO: Loaded router module.
+2026/03/02 15:04:22 wazuh-modulesd:content_manager: INFO: Loaded content_manager module.
+2026/03/02 15:04:22 wazuh-modulesd:inventory-harvester: INFO: Loaded Inventory harvester module.
+Starting Wazuh v4.14.2...
+Started wazuh-apid...
+Started wazuh-csyslogd...
+Started wazuh-dbd...
+2026/03/02 15:04:26 wazuh-integratord: INFO: Remote integrations not configured. Clean exit.
+Started wazuh-integratord...
+Started wazuh-agentlessd...
+Started wazuh-authd...
+Started wazuh-db...
+Started wazuh-execd...
+Started wazuh-analysisd...
+Started wazuh-syscheckd...
+Started wazuh-remoted...
+Started wazuh-logcollector...
+Started wazuh-monitord...
+2026/03/02 15:04:35 wazuh-modulesd:router: INFO: Loaded router module.
+2026/03/02 15:04:35 wazuh-modulesd:content_manager: INFO: Loaded content_manager module.
+2026/03/02 15:04:35 wazuh-modulesd:inventory-harvester: INFO: Loaded Inventory harvester module.
+Started wazuh-modulesd...
+Completed.
+[cont-init.d] 2-manager: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+starting Filebeat
+2026/03/02 15:04:35 sca: INFO: Starting evaluation of policy: '/var/ossec/ruleset/sca/cis_amazon_linux_2023.yml'
+2026/03/02 15:04:36 wazuh-modulesd:syscollector: INFO: Module started.
+2026/03/02 15:04:36 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/03/02 15:04:37 wazuh-syscheckd: INFO: (6009): File integrity monitoring scan ended.
+2026/03/02 15:04:37 wazuh-syscheckd: INFO: FIM sync module started.
+2026/03/02 15:04:38 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-packages-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:38 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-vulnerabilities-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:38 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-system-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-processes-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+[services.d] done.
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-ports-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-hotfixes-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:39 wazuh-modulesd:vulnerability-scanner: ERROR: Error opening the database: Vendor map can not be found in DB..
+2026/03/02 15:04:39 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-hardware-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:40 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-protocols-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:40 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-interfaces-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:40 wazuh-modulesd:vulnerability-scanner: INFO: Vulnerability scanner module started.
+2026/03/02 15:04:41 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-networks-wazuh.manager', retrying until the connection is successful.
+2026-03-02T15:04:41.395Z	INFO	instance/beat.go:645	Home path: [/usr/share/filebeat] Config path: [/etc/filebeat] Data path: [/var/lib/filebeat] Logs path: [/var/log/filebeat]
+2026-03-02T15:04:41.402Z	INFO	instance/beat.go:653	Beat ID: 41382542-bd00-4157-b169-bbf2d6e63bc5
+2026-03-02T15:04:41.403Z	INFO	[seccomp]	seccomp/seccomp.go:124	Syscall filter successfully installed
+2026-03-02T15:04:41.403Z	INFO	[beat]	instance/beat.go:981	Beat info	{"system_info": {"beat": {"path": {"config": "/etc/filebeat", "data": "/var/lib/filebeat", "home": "/usr/share/filebeat", "logs": "/var/log/filebeat"}, "type": "filebeat", "uuid": "41382542-bd00-4157-b169-bbf2d6e63bc5"}}}
+2026-03-02T15:04:41.404Z	INFO	[beat]	instance/beat.go:990	Build info	{"system_info": {"build": {"commit": "aacf9ecd9c494aa0908f61fbca82c906b16562a8", "libbeat": "7.10.2", "time": "2025-10-17T12:05:34.000Z", "version": "7.10.2"}}}
+2026-03-02T15:04:41.404Z	INFO	[beat]	instance/beat.go:993	Go runtime info	{"system_info": {"go": {"os":"linux","arch":"amd64","max_procs":4,"version":"go1.14.12"}}}
+2026-03-02T15:04:41.425Z	INFO	[beat]	instance/beat.go:997	Host info	{"system_info": {"host": {"architecture":"x86_64","boot_time":"2026-03-02T15:02:24Z","containerized":false,"name":"wazuh.manager","ip":["127.0.0.1/8","::1/128","172.18.0.3/16"],"kernel_version":"6.6.87.2-microsoft-standard-WSL2","mac":["8a:28:b6:55:06:36"],"os":{"family":"redhat","platform":"amzn","name":"Amazon Linux","version":"2023","major":2023,"minor":10,"patch":20260120},"timezone":"UTC","timezone_offset_sec":0}}}
+2026-03-02T15:04:41.430Z	INFO	[beat]	instance/beat.go:1026	Process info	{"system_info": {"process": {"capabilities": {"inheritable":null,"permitted":["chown","dac_override","fowner","fsetid","kill","setgid","setuid","setpcap","net_bind_service","net_raw","sys_chroot","mknod","audit_write","setfcap"],"effective":["chown","dac_override","fowner","fsetid","kill","setgid","setuid","setpcap","net_bind_service","net_raw","sys_chroot","mknod","audit_write","setfcap"],"bounding":["chown","dac_override","fowner","fsetid","kill","setgid","setuid","setpcap","net_bind_service","net_raw","sys_chroot","mknod","audit_write","setfcap"],"ambient":null}, "cwd": "/run/s6/services/filebeat", "exe": "/usr/share/filebeat/bin/filebeat", "name": "filebeat", "pid": 1509, "ppid": 1506, "seccomp": {"mode":"filter","no_new_privs":true}, "start_time": "2026-03-02T15:04:38.770Z"}}}
+2026-03-02T15:04:41.432Z	INFO	instance/beat.go:299	Setup Beat: filebeat; Version: 7.10.2
+2026-03-02T15:04:41.844Z	INFO	eslegclient/connection.go:99	elasticsearch url: https://wazuh.indexer:9200
+2026-03-02T15:04:41.844Z	INFO	[publisher]	pipeline/module.go:113	Beat name: wazuh.manager
+2026-03-02T15:04:41.893Z	INFO	beater/filebeat.go:117	Enabled modules/filesets:  (), wazuh (alerts)
+2026-03-02T15:04:41.913Z	INFO	instance/beat.go:455	filebeat start running.
+2026-03-02T15:04:41.916Z	INFO	memlog/store.go:119	Loading data file of '/var/lib/filebeat/registry/filebeat' succeeded. Active transaction id=0
+2026-03-02T15:04:41.918Z	INFO	memlog/store.go:124	Finished loading transaction log file for '/var/lib/filebeat/registry/filebeat'. Active transaction id=30
+2026-03-02T15:04:41.920Z	INFO	[registrar]	registrar/registrar.go:109	States Loaded from registrar: 1
+2026-03-02T15:04:41.931Z	INFO	[crawler]	beater/crawler.go:71	Loading Inputs: 1
+2026-03-02T15:04:41.933Z	INFO	log/input.go:157	Configured paths: [/var/ossec/logs/alerts/alerts.json]
+2026-03-02T15:04:41.969Z	INFO	[crawler]	beater/crawler.go:141	Starting input (ID: 9132358592892857476)
+2026-03-02T15:04:41.969Z	INFO	[crawler]	beater/crawler.go:108	Loading and starting Inputs completed. Enabled inputs: 1
+2026-03-02T15:04:41.969Z	INFO	log/harvester.go:302	Harvester started for file: /var/ossec/logs/alerts/alerts.json
+2026/03/02 15:04:42 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-users-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:42 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-groups-wazuh.manager', retrying until the connection is successful.
+2026-03-02T15:04:43.021Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:04:43.021Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:04:43.049Z	INFO	[publisher_pipeline_output]	pipeline/output.go:143	Connecting to backoff(elasticsearch(https://wazuh.indexer:9200))
+2026/03/02 15:04:43 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-browser-extensions-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:43 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-services-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:04:43 logger-helper: INFO: InventoryHarvesterFacade module started.
+2026-03-02T15:04:44.696Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.2:9200: connect: connection refused
+2026-03-02T15:04:44.697Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:04:44.697Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:04:44.697Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 1 reconnect attempt(s)
+2026-03-02T15:04:48.265Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.2:9200: connect: connection refused
+2026-03-02T15:04:48.265Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 2 reconnect attempt(s)
+2026-03-02T15:04:48.303Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:04:48.303Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:04:53.263Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.2:9200: connect: connection refused
+2026-03-02T15:04:53.264Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 3 reconnect attempt(s)
+2026-03-02T15:04:53.276Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:04:53.276Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:05:03.179Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.2:9200: connect: connection refused
+2026-03-02T15:05:03.185Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 4 reconnect attempt(s)
+2026-03-02T15:05:03.185Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:05:03.185Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026/03/02 15:05:15 sca: INFO: Evaluation finished for policy '/var/ossec/ruleset/sca/cis_amazon_linux_2023.yml'
+2026/03/02 15:05:15 sca: INFO: Security Configuration Assessment scan finished. Duration: 40 seconds.
+2026/03/02 15:05:19 wazuh-syscheckd: INFO: netstat not available. Skipping port check.
+2026-03-02T15:05:21.810Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.2:9200: connect: connection refused
+2026-03-02T15:05:21.836Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 5 reconnect attempt(s)
+2026-03-02T15:05:21.824Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:05:21.861Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026/03/02 15:05:24 rootcheck: INFO: Ending rootcheck scan.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-packages-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-system-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-processes-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-vulnerabilities-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hardware-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-ports-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hotfixes-wazuh.manager.
+2026/03/02 15:05:42 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-protocols-wazuh.manager.
+2026/03/02 15:05:43 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-interfaces-wazuh.manager.
+2026/03/02 15:05:43 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-networks-wazuh.manager.
+2026/03/02 15:05:44 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-users-wazuh.manager.
+2026/03/02 15:05:44 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-groups-wazuh.manager.
+2026/03/02 15:05:45 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-browser-extensions-wazuh.manager.
+2026/03/02 15:05:46 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-services-wazuh.manager.
+2026/03/02 15:05:56 wazuh-modulesd:vulnerability-scanner: INFO: Initiating update feed process.
+2026-03-02T15:05:59.825Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): 503 Service Unavailable: OpenSearch Security not initialized.
+2026-03-02T15:05:59.838Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 6 reconnect attempt(s)
+2026-03-02T15:05:59.840Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:05:59.841Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:05:59.891Z	INFO	[esclientleg]	eslegclient/connection.go:314	Attempting to connect to Elasticsearch version 7.10.2
+2026-03-02T15:05:59.901Z	INFO	[esclientleg]	eslegclient/connection.go:314	Attempting to connect to Elasticsearch version 7.10.2
+2026-03-02T15:05:59.909Z	INFO	template/load.go:183	Existing template will be overwritten, as overwrite is enabled.
+2026-03-02T15:05:59.922Z	INFO	template/load.go:117	Try loading template wazuh to Elasticsearch
+2026-03-02T15:06:00.235Z	INFO	template/load.go:109	template with name 'wazuh' loaded.
+2026-03-02T15:06:00.235Z	INFO	[index-management]	idxmgmt/std.go:298	Loaded index template.
+2026-03-02T15:06:00.252Z	INFO	[publisher_pipeline_output]	pipeline/output.go:151	Connection to backoff(elasticsearch(https://wazuh.indexer:9200)) established
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 0-wazuh-init: executing... 
+/var/ossec/data_tmp/permanent/var/ossec/api/configuration/
+The path /var/ossec/api/configuration is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/etc/
+The path /var/ossec/etc is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/logs/
+The path /var/ossec/logs is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/queue/
+The path /var/ossec/queue is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/agentless/
+The path /var/ossec/agentless is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/var/multigroups/
+Installing /var/ossec/var/multigroups
+Error executing command: 'cp -ar /var/ossec/data_tmp/permanent/var/ossec/var/multigroups/. /var/ossec/var/multigroups'.
+Exiting.
+[cont-init.d] 0-wazuh-init: exited 1.
+[cont-init.d] 1-config-filebeat: executing... 
+Customize Elasticsearch output IP
+Configuring username.
+Configuring password.
+Configuring SSL verification mode.
+Configuring Certificate Authorities.
+Configuring SSL Certificate.
+Configuring SSL Key.
+[cont-init.d] 1-config-filebeat: exited 0.
+[cont-init.d] 2-manager: executing... 
+Configuring password.
+2026/03/02 15:25:06 wazuh-modulesd:router: INFO: Loaded router module.
+2026/03/02 15:25:06 wazuh-modulesd:content_manager: INFO: Loaded content_manager module.
+2026/03/02 15:25:06 wazuh-modulesd:inventory-harvester: INFO: Loaded Inventory harvester module.
+Starting Wazuh v4.14.2...
+wazuh-apid: Process 571 not used by Wazuh, removing...
+wazuh-apid: Non existent process 579, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 573, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 576, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 572, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 579, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 573, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 576, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 572, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 579, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 573, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 576, removing from /var/ossec/var/run...
+wazuh-apid: Non existent process 572, removing from /var/ossec/var/run...
+Started wazuh-apid...
+Started wazuh-csyslogd...
+Started wazuh-dbd...
+2026/03/02 15:25:11 wazuh-integratord: INFO: Remote integrations not configured. Clean exit.
+Started wazuh-integratord...
+Started wazuh-agentlessd...
+wazuh-authd: Process 621 not used by Wazuh, removing...
+Started wazuh-authd...
+wazuh-db: Process 639 not used by Wazuh, removing...
+Started wazuh-db...
+wazuh-execd: Process 674 not used by Wazuh, removing...
+Started wazuh-execd...
+wazuh-analysisd: Process 688 not used by Wazuh, removing...
+Started wazuh-analysisd...
+wazuh-syscheckd: Process 701 not used by Wazuh, removing...
+Started wazuh-syscheckd...
+wazuh-remoted: Process 716 not used by Wazuh, removing...
+Started wazuh-remoted...
+wazuh-logcollector: Process 757 not used by Wazuh, removing...
+Started wazuh-logcollector...
+wazuh-monitord: Process 822 not used by Wazuh, removing...
+Started wazuh-monitord...
+wazuh-modulesd: Process 844 not used by Wazuh, removing...
+2026/03/02 15:25:17 wazuh-modulesd:router: INFO: Loaded router module.
+2026/03/02 15:25:17 wazuh-modulesd:content_manager: INFO: Loaded content_manager module.
+2026/03/02 15:25:17 wazuh-modulesd:inventory-harvester: INFO: Loaded Inventory harvester module.
+Started wazuh-modulesd...
+Completed.
+[cont-init.d] 2-manager: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+2026/03/02 15:25:19 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-protocols-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-interfaces-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-networks-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-users-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 wazuh-modulesd:vulnerability-scanner: ERROR: Error opening the database: Vendor map can not be found in DB..
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-groups-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-browser-extensions-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 logger-helper: INFO: InventoryHarvesterFacade module started.
+2026/03/02 15:25:20 indexer-connector: WARNING: IndexerConnector initialization failed for index 'wazuh-states-inventory-services-wazuh.manager', retrying until the connection is successful.
+2026/03/02 15:25:20 wazuh-modulesd:vulnerability-scanner: INFO: Vulnerability scanner module started.
+starting Filebeat
+[services.d] done.
+2026-03-02T15:25:22.735Z	INFO	instance/beat.go:645	Home path: [/usr/share/filebeat] Config path: [/etc/filebeat] Data path: [/var/lib/filebeat] Logs path: [/var/log/filebeat]
+2026-03-02T15:25:22.739Z	INFO	instance/beat.go:653	Beat ID: 41382542-bd00-4157-b169-bbf2d6e63bc5
+2026-03-02T15:25:22.740Z	INFO	[seccomp]	seccomp/seccomp.go:124	Syscall filter successfully installed
+2026-03-02T15:25:22.752Z	INFO	[beat]	instance/beat.go:981	Beat info	{"system_info": {"beat": {"path": {"config": "/etc/filebeat", "data": "/var/lib/filebeat", "home": "/usr/share/filebeat", "logs": "/var/log/filebeat"}, "type": "filebeat", "uuid": "41382542-bd00-4157-b169-bbf2d6e63bc5"}}}
+2026-03-02T15:25:22.755Z	INFO	[beat]	instance/beat.go:990	Build info	{"system_info": {"build": {"commit": "aacf9ecd9c494aa0908f61fbca82c906b16562a8", "libbeat": "7.10.2", "time": "2025-10-17T12:05:34.000Z", "version": "7.10.2"}}}
+2026-03-02T15:25:22.755Z	INFO	[beat]	instance/beat.go:993	Go runtime info	{"system_info": {"go": {"os":"linux","arch":"amd64","max_procs":4,"version":"go1.14.12"}}}
+2026-03-02T15:25:22.772Z	INFO	[beat]	instance/beat.go:997	Host info	{"system_info": {"host": {"architecture":"x86_64","boot_time":"2026-03-02T15:24:38Z","containerized":false,"name":"wazuh.manager","ip":["127.0.0.1/8","::1/128","172.18.0.2/16"],"kernel_version":"6.6.87.2-microsoft-standard-WSL2","mac":["3e:7c:14:17:a3:da"],"os":{"family":"redhat","platform":"amzn","name":"Amazon Linux","version":"2023","major":2023,"minor":10,"patch":20260120},"timezone":"UTC","timezone_offset_sec":0}}}
+2026-03-02T15:25:22.775Z	INFO	[beat]	instance/beat.go:1026	Process info	{"system_info": {"process": {"capabilities": {"inheritable":null,"permitted":["chown","dac_override","fowner","fsetid","kill","setgid","setuid","setpcap","net_bind_service","net_raw","sys_chroot","mknod","audit_write","setfcap"],"effective":["chown","dac_override","fowner","fsetid","kill","setgid","setuid","setpcap","net_bind_service","net_raw","sys_chroot","mknod","audit_write","setfcap"],"bounding":["chown","dac_override","fowner","fsetid","kill","setgid","setuid","setpcap","net_bind_service","net_raw","sys_chroot","mknod","audit_write","setfcap"],"ambient":null}, "cwd": "/run/s6/services/filebeat", "exe": "/usr/share/filebeat/bin/filebeat", "name": "filebeat", "pid": 1765, "ppid": 1759, "seccomp": {"mode":"filter","no_new_privs":true}, "start_time": "2026-03-02T15:25:21.100Z"}}}
+2026-03-02T15:25:22.775Z	INFO	instance/beat.go:299	Setup Beat: filebeat; Version: 7.10.2
+2026-03-02T15:25:22.888Z	INFO	eslegclient/connection.go:99	elasticsearch url: https://wazuh.indexer:9200
+2026-03-02T15:25:22.896Z	INFO	[publisher]	pipeline/module.go:113	Beat name: wazuh.manager
+2026-03-02T15:25:23.046Z	INFO	beater/filebeat.go:117	Enabled modules/filesets:  (), wazuh (alerts)
+2026-03-02T15:25:23.055Z	INFO	instance/beat.go:455	filebeat start running.
+2026-03-02T15:25:23.056Z	INFO	memlog/store.go:119	Loading data file of '/var/lib/filebeat/registry/filebeat' succeeded. Active transaction id=0
+2026-03-02T15:25:23.069Z	INFO	memlog/store.go:124	Finished loading transaction log file for '/var/lib/filebeat/registry/filebeat'. Active transaction id=36
+2026-03-02T15:25:23.070Z	INFO	[registrar]	registrar/registrar.go:109	States Loaded from registrar: 1
+2026-03-02T15:25:23.070Z	INFO	[crawler]	beater/crawler.go:71	Loading Inputs: 1
+2026-03-02T15:25:23.072Z	INFO	log/input.go:157	Configured paths: [/var/ossec/logs/alerts/alerts.json]
+2026-03-02T15:25:23.084Z	INFO	[crawler]	beater/crawler.go:141	Starting input (ID: 9132358592892857476)
+2026-03-02T15:25:23.084Z	INFO	[crawler]	beater/crawler.go:108	Loading and starting Inputs completed. Enabled inputs: 1
+2026-03-02T15:25:23.089Z	INFO	log/harvester.go:302	Harvester started for file: /var/ossec/logs/alerts/alerts.json
+2026-03-02T15:25:24.123Z	INFO	[publisher_pipeline_output]	pipeline/output.go:143	Connecting to backoff(elasticsearch(https://wazuh.indexer:9200))
+2026-03-02T15:25:24.123Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:25:24.123Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:25:25.973Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.4:9200: connect: connection refused
+2026-03-02T15:25:25.973Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 1 reconnect attempt(s)
+2026-03-02T15:25:25.974Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:25:25.974Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:25:29.329Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.4:9200: connect: connection refused
+2026-03-02T15:25:29.329Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 2 reconnect attempt(s)
+2026-03-02T15:25:29.330Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:25:29.330Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:25:34.205Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.4:9200: connect: connection refused
+2026-03-02T15:25:34.205Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 3 reconnect attempt(s)
+2026-03-02T15:25:34.205Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:25:34.205Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:25:46.856Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.4:9200: connect: connection refused
+2026-03-02T15:25:46.860Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 4 reconnect attempt(s)
+2026-03-02T15:25:46.860Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:25:46.860Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026/03/02 15:25:51 sca: INFO: Evaluation finished for policy '/var/ossec/ruleset/sca/cis_amazon_linux_2023.yml'
+2026/03/02 15:25:51 sca: INFO: Security Configuration Assessment scan finished. Duration: 34 seconds.
+2026/03/02 15:25:57 wazuh-syscheckd: INFO: netstat not available. Skipping port check.
+2026/03/02 15:26:02 rootcheck: INFO: Ending rootcheck scan.
+2026-03-02T15:26:17.312Z	ERROR	[publisher_pipeline_output]	pipeline/output.go:154	Failed to connect to backoff(elasticsearch(https://wazuh.indexer:9200)): Get "https://wazuh.indexer:9200": dial tcp 172.18.0.4:9200: connect: connection refused
+2026-03-02T15:26:17.315Z	INFO	[publisher_pipeline_output]	pipeline/output.go:145	Attempting to reconnect to backoff(elasticsearch(https://wazuh.indexer:9200)) with 5 reconnect attempt(s)
+2026-03-02T15:26:17.315Z	INFO	[publisher]	pipeline/retry.go:219	retryer: send unwait signal to consumer
+2026-03-02T15:26:17.321Z	INFO	[publisher]	pipeline/retry.go:223	  done
+2026-03-02T15:26:18.624Z	INFO	[esclientleg]	eslegclient/connection.go:314	Attempting to connect to Elasticsearch version 7.10.2
+2026-03-02T15:26:18.669Z	INFO	[esclientleg]	eslegclient/connection.go:314	Attempting to connect to Elasticsearch version 7.10.2
+2026-03-02T15:26:18.746Z	INFO	template/load.go:183	Existing template will be overwritten, as overwrite is enabled.
+2026-03-02T15:26:18.764Z	INFO	template/load.go:117	Try loading template wazuh to Elasticsearch
+2026-03-02T15:26:19.198Z	INFO	template/load.go:109	template with name 'wazuh' loaded.
+2026-03-02T15:26:19.198Z	INFO	[index-management]	idxmgmt/std.go:298	Loaded index template.
+2026-03-02T15:26:19.198Z	INFO	[publisher_pipeline_output]	pipeline/output.go:151	Connection to backoff(elasticsearch(https://wazuh.indexer:9200)) established
+2026/03/02 15:26:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-groups-wazuh.manager.
+2026/03/02 15:26:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-services-wazuh.manager.
+2026/03/02 15:26:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-browser-extensions-wazuh.manager.
+2026/03/02 15:27:08 wazuh-modulesd:vulnerability-scanner: INFO: Initiating update feed process.
+2026/03/02 15:27:21 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-packages-wazuh.manager.
+2026/03/02 15:27:22 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-vulnerabilities-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-processes-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-system-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-ports-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-networks-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hardware-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-hotfixes-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-protocols-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-interfaces-wazuh.manager.
+2026/03/02 15:27:23 indexer-connector: INFO: IndexerConnector initialized successfully for index: wazuh-states-inventory-users-wazuh.manager.
+2026-03-02T15:30:35.144Z	INFO	log/harvester.go:333	File is inactive: /var/ossec/logs/alerts/alerts.json. Closing because close_inactive of 5m0s reached.
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 0-wazuh-init: executing... 
+/var/ossec/data_tmp/permanent/var/ossec/api/configuration/
+The path /var/ossec/api/configuration is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/etc/
+The path /var/ossec/etc is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/logs/
+The path /var/ossec/logs is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/queue/
+The path /var/ossec/queue is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/agentless/
+The path /var/ossec/agentless is already mounted
+/var/ossec/data_tmp/permanent/var/ossec/var/multigroups/
+Installing /var/ossec/var/multigroups
+Error executing command: 'cp -ar /var/ossec/data_tmp/permanent/var/ossec/var/multigroups/. /var/ossec/var/multigroups'.
+Exiting.
+[cont-init.d] 0-wazuh-init: exited 1.
+[cont-init.d] 1-config-filebeat: executing... 
+Customize Elasticsearch output IP
+Configuring username.
+Configuring password.
+Configuring SSL verification mode.
+Configuring Certificate Authorities.
+Configuring SSL Certificate.
+Configuring SSL Key.
+[cont-init.d] 1-config-filebeat: exited 0.
+[cont-init.d] 2-manager: executing... 
